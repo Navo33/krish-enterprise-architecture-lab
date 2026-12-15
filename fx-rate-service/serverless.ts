@@ -18,7 +18,7 @@ const config: AWS = {
     name: 'aws',
     runtime: 'nodejs24.x',
     architecture: 'arm64', // Graviton: cheaper per ms than x86_64
-    region: 'us-west-1', // US West (N. California)
+    region: 'ap-southeast-2',
     stage: "${opt:stage, 'dev'}",
     memorySize: 256,
     timeout: 10,
